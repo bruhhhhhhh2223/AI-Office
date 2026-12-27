@@ -24,7 +24,7 @@ There is no Mac version. So far it has only been tested on one PC.
 
 ## What is in it
 
-- **Hire workers**: your office starts with Claude. Add others, such as Blender, Unreal Engine or Higgsfield
+- **Hire workers**: your office starts with Claude. Add others, such as Blender, Unreal Engine, Higgsfield or Obsidian, who looks after your Obsidian vault
 - **Edit office**: move the furniture and add desks
 - **Themes**: ten looks for the whole office, such as Space Station, Castle, Underwater and Fiesta
 - **Claude's mood**: Savage, Boss or Chill. It only changes how Claude acts in the office. Savage has cartoon violence, without blood
