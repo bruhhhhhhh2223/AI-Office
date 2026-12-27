@@ -24,8 +24,12 @@ There is no Mac version. So far it has only been tested on one PC.
 
 ## What is in it
 
-- **Hire workers**: your office starts with Claude. Add others, such as Blender or Unreal Engine
+- **Hire workers**: your office starts with Claude. Add others, such as Blender, Unreal Engine or Higgsfield
 - **Edit office**: move the furniture and add desks
+- **Themes**: ten looks for the whole office, such as Space Station, Castle, Underwater and Fiesta
+- **Claude's mood**: Savage, Boss or Chill. It only changes how Claude acts in the office. Savage has cartoon violence, without blood
+- **15 languages**: translated by AI and not yet checked by native speakers. The tutorial is in English
+- **Settings**: one button for everything you can change
 - **Pets**: cats, dogs, a tiny dragon and more
 - **Failure reports**: in plain words, in the desk drawer of the worker it happened to
 - **Resolve**: hands a failure to Claude to find the real cause
