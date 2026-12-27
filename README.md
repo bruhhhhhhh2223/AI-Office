@@ -26,7 +26,7 @@ There is no Mac version. So far it has only been tested on one PC.
 
 - **Hire workers**: your office starts with Claude. Add others, such as Blender, Unreal Engine, Higgsfield or Obsidian, who looks after your Obsidian vault
 - **Edit office**: move the furniture and add desks
-- **Themes**: ten looks for the whole office, such as Space Station, Castle, Underwater and Fiesta
+- **Themes**: 46 looks for the whole office: Paris, Tokyo, Ancient Egypt, a villain lair, a 90s mall, an office made of cheese and many more
 - **Claude's mood**: Savage, Boss or Chill. It only changes how Claude acts in the office. Savage has cartoon violence, without blood
 - **15 languages**: translated by AI and not yet checked by native speakers. The tutorial is in English
 - **Settings**: one button for everything you can change
@@ -35,6 +35,10 @@ There is no Mac version. So far it has only been tested on one PC.
 - **Resolve**: hands a failure to Claude to find the real cause
 
 The tutorial with pictures is behind **How it works** in the app.
+
+## All 46 themes
+
+![All 46 themes](themes.jpg)
 
 ## Privacy
 
