@@ -25,6 +25,9 @@ There is no Mac version. So far it has only been tested on one PC.
 ## What is in it
 
 - **Hire workers**: your office starts with Claude. Add others, such as Blender, Unreal Engine, Higgsfield or Obsidian, who looks after your Obsidian vault
+- **Grab them**: pick up a worker or a pet with the mouse and carry them around. Drop them at their desk and hear what they think of it
+- **Zoom**: look around inside the office, up close
+- **Click a computer**: it tells you in simple words what that worker is doing right now
 - **Edit office**: move the furniture and add desks
 - **Themes**: 46 looks for the whole office: Paris, Tokyo, Ancient Egypt, a villain lair, a 90s mall, an office made of cheese and many more
 - **Claude's mood**: Savage, Boss or Chill. It only changes how Claude acts in the office. Savage has cartoon violence, without blood
