@@ -27,12 +27,13 @@ There is no Mac version. So far it has only been tested on one PC.
 - **Hire workers**: your office starts with Claude. Add others, such as Blender, Unreal Engine, Higgsfield or Obsidian, who looks after your Obsidian vault
 - **Grab them**: pick up a worker or a pet with the mouse and carry them around. Drop them at their desk and hear what they think of it
 - **Zoom**: look around inside the office, up close
-- **Click a computer**: it tells you in simple words what that worker is doing right now
+- **Click a computer**: it tells you in simple words what that worker is doing right now, and what is still running in the background. A small hourglass on the screen shows that something is
 - **Edit office**: move the furniture and add desks
 - **Themes**: 46 looks for the whole office: Paris, Tokyo, Ancient Egypt, a villain lair, a 90s mall, an office made of cheese and many more
 - **Claude's mood**: Savage, Boss or Chill. It only changes how Claude acts in the office. Savage has cartoon violence, without blood
 - **15 languages**: translated by AI and not yet checked by native speakers. The tutorial is in English
 - **Settings**: one button for everything you can change
+- **Light**: about 200 MB of memory for the window, and it takes a nap when you minimize it
 - **Pets**: cats, dogs, a tiny dragon and more
 - **Failure reports**: in plain words, in the desk drawer of the worker it happened to
 - **Resolve**: hands a failure to Claude to find the real cause
